@@ -43,3 +43,34 @@ img {
     padding-bottom: 0.3rem;
     border-bottom: 1px solid var(--mid-col);
 }
+
+/* Carousel arrows sit over photos, so they need a backing to stay visible.
+   Scoped to .blog-post to outrank carousel.css, which loads later. */
+.blog-post .f-carousel {
+    --f-button-bg: rgba(255, 255, 255, 0.75);
+    --f-button-hover-bg: rgba(255, 255, 255, 0.95);
+    --f-button-active-bg: rgba(255, 255, 255, 0.95);
+    --f-button-color: #222;
+    --f-button-hover-color: #000;
+    --f-button-border-radius: 50%;
+}
+
+.page-dark-mode .blog-post .f-carousel__dot {
+    --f-carousel-dot-color: #bbb;
+}
+
+/* Keeps portrait photos, and so the whole carousel, within the screen height */
+.blog-post .f-carousel img {
+    max-height: 80vh;
+    width: auto;
+}
+
+/* Every slide takes the tallest slide's height, so shorter images sit in the middle of it */
+.blog-post .f-carousel__slide {
+    display: flex;
+    align-items: center;
+}
+
+.blog-post .f-carousel__slide > a {
+    width: 100%;
+}

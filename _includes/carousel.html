@@ -1,0 +1,12 @@
+{%- comment -%}
+Each line of include.images is "path | caption".
+{%- endcomment -%}
+{%- assign carousel_lines = include.images | strip | newline_to_br | split: "<br />" -%}
+<div class="f-carousel">
+{%- for line in carousel_lines -%}
+{%- assign fields = line | split: "|" -%}
+{%- assign src = fields[0] | strip -%}
+{%- assign caption = fields[1] | strip | escape -%}
+<div class="f-carousel__slide"><img src="{{ src }}" alt="{{ caption }}" loading="lazy"></div>
+{%- endfor -%}
+</div>
