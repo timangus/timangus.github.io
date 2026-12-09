@@ -17,15 +17,17 @@ Remember the puddle of coolant? Well, the coolant hoses seemed to be under press
 
 While the head was off I decided to give it a bit of a clean and it was very dirty thanks (most likely) to EGR valve based filth. Very dirty. I think I emptied about three cans of carb cleaner into the thing.
 
-![Kangoo Cylinder Head](/assets/kangoo/cylinder-head.jpg)
-
-![Kangoo Gunk](/assets/kangoo/gunk.jpg)
+{% include carousel.html images="
+/assets/kangoo/cylinder-head.jpg | Kangoo Cylinder Head
+/assets/kangoo/gunk.jpg | Kangoo Gunk
+" %}
 
 I cleaned up the piston crowns too, and the top of the block, discovering evidence of some past valve/piston "interfacing"; presumably it had snapped a belt at some point in the past. 
 
-![Kangoo Interference](/assets/kangoo/interference.jpg)
-
-![Kangoo Block](/assets/kangoo/cleaned-up.jpg)
+{% include carousel.html images="
+/assets/kangoo/interference.jpg | Kangoo Interference
+/assets/kangoo/cleaned-up.jpg | Kangoo Block
+" %}
 
 This past failure was in the same cylinder around which the head gasket failed, making me think that perhaps they were related. I got the head back on, almost giving myself a hernia in the process, and got it timed up using a custom machined bolt (specs found on a Renault forum) that fixes the crank in position. Incidentally, on this particular engine (K9K) and I assume many other Renaults, the crank timing pulley is not keyed to the crank at all, meaning it's relying purely on the friction of the bolt to hold it in position. This revelation only served to reinforce my (unfair?) prejudices about French engineering, versus my experience with VWs.
 
