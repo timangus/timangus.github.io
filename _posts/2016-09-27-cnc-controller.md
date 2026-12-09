@@ -13,17 +13,18 @@ I got a metal off-the-shelf box from somewhere. It needed to house the existing 
 
 Given I had a CNC machine, it seems rude not to CNC out the front and back panels as required.
 
-![Front](/assets/milling/front.jpg)
-
-![Back](/assets/milling/back.jpg)
+{% include carousel.html images="
+/assets/milling/front.jpg | Front
+/assets/milling/back.jpg | Back
+" %}
 
 You'll notice there are several LEDs on the front panel, indicating this or that. I could have tediously desoldered the existing LEDs from their respective boards on the interior and extended them via wires. I had discovered [light pipes](https://uk.rs-online.com/web/c/displays-optoelectronics/led-lighting-components/led-light-pipes/) though, and used those to extend the LEDs optically, rather than electrically.
 
-![Light Pipe Bracket 1](/assets/milling/lightpipe-bracket.jpg)
-
-![Light Pipe Bracket 2](/assets/milling/lightpipe-bracket-front.jpg)
-
-![Front](/assets/milling/front-illuminated.jpg)
+{% include carousel.html images="
+/assets/milling/lightpipe-bracket.jpg | Light Pipe Bracket 1
+/assets/milling/lightpipe-bracket-front.jpg | Light Pipe Bracket 2
+/assets/milling/front-illuminated.jpg | Front
+" %}
 
 These days all the brackets would have been *much* faster to fabricate with a 3D printer, but this predates me getting one. Here's the box in-situ.
 
