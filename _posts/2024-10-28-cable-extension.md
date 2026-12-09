@@ -15,13 +15,12 @@ I 3D printed a couple of moulds, roughly the dimensions of the cable outer.
 
 Then I used a glue gun to liberally coat the "naked" portion of the join from all angles, wrapped it in grease proof paper, quickly pressing it between the two moulds.
 
-![Glue Gun](/assets/misc/cable-splice-3.jpg)
-
-![Pressing](/assets/misc/cable-splice-4.jpg)
-
-![De-mould](/assets/misc/cable-splice-5.jpg)
-
-![De-paper](/assets/misc/cable-splice-6.jpg)
+{% include carousel.html images="
+/assets/misc/cable-splice-3.jpg | Glue Gun
+/assets/misc/cable-splice-4.jpg | Pressing
+/assets/misc/cable-splice-5.jpg | De-mould
+/assets/misc/cable-splice-6.jpg | De-paper
+" %}
 
 The excess was trimmed, and I then applied a bit of external heat shrink as a belt and braces measure.
 
