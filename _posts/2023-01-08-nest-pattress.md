@@ -11,9 +11,10 @@ I did very little research before getting one; they all seemed much of a muchnes
 
 3D printing's propensity for being a solution looking for problems came to the fore and I designed a [pattress](https://www.printables.com/model/365158-google-nest-thermostat-heat-link-pattressadapter-f) that adapts the Google Heat Link to a standard UK backbox.
 
-![Heat Link Pattress](/assets/3dprinting/heatlink-pattress-1.jpg)
-
-![Heat Link Pattress](/assets/3dprinting/heatlink-pattress-2.jpg)
+{% include carousel.html images="
+/assets/3dprinting/heatlink-pattress-1.jpg | Heat Link Pattress
+/assets/3dprinting/heatlink-pattress-2.jpg | Heat Link Pattress
+" %}
 
 This resulted in a much neater installation that I would have otherwise achieved.
 
