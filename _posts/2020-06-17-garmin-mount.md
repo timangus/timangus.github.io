@@ -18,14 +18,15 @@ What I've come up with is a multi piece design that prints without support, and 
 
 It's a print-in-place design with an integrated hinge, requiring no supports. I've uploaded it to the [usual place](https://www.printables.com/model/156668-yet-another-garminwahoo-bike-handlebar-mount) in various versions and dimensions; at the time of writing it's my most popular model.
 
-![Garmin Mount](/assets/3dprinting/garmin-mount-1.webp)
-
-![Garmin Mount](/assets/3dprinting/garmin-mount-2.webp)
-
-![Garmin Mount](/assets/3dprinting/garmin-mount-3.jpg)
+{% include carousel.html images="
+/assets/3dprinting/garmin-mount-1.webp | Garmin Mount
+/assets/3dprinting/garmin-mount-2.webp | Garmin Mount
+/assets/3dprinting/garmin-mount-3.jpg | Garmin Mount
+" %}
 
 I've also split out the main interface into its own [model](https://www.printables.com/model/156670-3d-printing-friendly-garminwahoo-interface), which has spawned a bunch of [derivatives](https://www.printables.com/model/156670-3d-printing-friendly-garminwahoo-interface/remixes).
 
-![Garmin Mount](/assets/3dprinting/garmin-mount-4.jpg)
-
-![Garmin Mount](/assets/3dprinting/garmin-mount-5.jpg)
+{% include carousel.html images="
+/assets/3dprinting/garmin-mount-4.jpg | Garmin Mount
+/assets/3dprinting/garmin-mount-5.jpg | Garmin Mount
+" %}
