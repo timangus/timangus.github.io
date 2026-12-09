@@ -9,9 +9,10 @@ In a [previous post]({% post_url 1998-01-01-guitar %}) I discussed making an ele
 
 The basic idea was that the previous cut down plastic base, folded over sheet metal cover and aluminium bracket (sadly I don't have any closeups) would all be a replaced with a plastic enclosure that is glued to the underside of the bridge.
 
-![GK Half](/assets/3dprinting/gk-half.jpg)
-
-![GK Half on Guitar](/assets/3dprinting/gk-half-guitar.jpg)
+{% include carousel.html images="
+/assets/3dprinting/gk-half.jpg | GK Half
+/assets/3dprinting/gk-half-guitar.jpg | GK Half on Guitar
+" %}
 
 Of course there were inevitably many prototypes.
 
@@ -19,6 +20,7 @@ Of course there were inevitably many prototypes.
 
 After carefully wet sanding it to get rid of layer lines it came out quite nice, and definitely much better than what it replaced.
 
-![GK Front](/assets/3dprinting/gk-front.jpg)
-
-![GK Side On](/assets/3dprinting/gk-sideon.jpg)
+{% include carousel.html images="
+/assets/3dprinting/gk-front.jpg | GK Front
+/assets/3dprinting/gk-sideon.jpg | GK Side On
+" %}
