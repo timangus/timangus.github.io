@@ -17,9 +17,10 @@ My first port of call was to survey the usual Chinese megastores e.g. AliExpress
 
 The PebbleBees themselves are nice bits of kit, pretty small and unobtrusive, are USB-C chargeable, and have a nice loud beeper and bright LEDs for when you want to locate an item. They also integrate with the Google Find Hub system, so you don't need to use any software from PebbleBee directly. They have obviously not been engineered for tracking a bin however, and have a key ring style form factor. Now I could have just got a bit of double sided tape or glue and stuck the thing to my bin and said job done, but this would have looked highly conspicuous to an inquisitive refuse collector and furthermore would have made charging the battery quite annoying. Fortunately it doesn't seem like this needs to be done particularly often, but if you've read any of this site before you'll know that I only need the vaguest of excuses for a 3D printing project.
 
-![Cross Section](/assets/3dprinting/bin-tracker-3.png)
-
-![Prototype](/assets/3dprinting/bin-tracker-5.jpg)
+{% include carousel.html images="
+/assets/3dprinting/bin-tracker-3.png | Cross Section
+/assets/3dprinting/bin-tracker-5.jpg | Prototype
+" %}
 
 The bin itself is a standard injection molded affair as you'll find in many cities across the world. I identified a suitably discreet pocket inbetween two reinforcing ribs, that was just about large enough for the tracker, and set about designing a housing. Eventually I arrived at a form where one half is permanently affixed to the bin, and the other secured to the first via two print-in-place screws, facilitating occasional removal for the aforementioned charging. The PebbleBee claims IPX6 water-resistance, but since it will always be facing downwards it should never get directly wet, besides condensation or humidity. Nevertheless I added a hole to the half that houses the tracker, doubling up as an outlet for the built in speaker and as a drain hole for any moisture that does accumulate.
 
