@@ -13,6 +13,7 @@ Instead therefore I made this [tool](https://www.printables.com/model/290506-whe
 
 The idea is that the end of the steel rule represents a point that is perfectly (or, perfectly enough) centred between the "dropouts" where the wheel hub sits. The jig can then be adjusted so that the fingers are equidistant from the sides of the steel rule. This is how bad it was initially.
 
-![Wheel Jig Calibration](/assets/3dprinting/wheel-jig-calibration-2.jpg)
-
-![Wheel Jig Calibration](/assets/3dprinting/wheel-jig-calibration-3.jpg)
+{% include carousel.html images="
+/assets/3dprinting/wheel-jig-calibration-2.jpg | Wheel Jig Calibration
+/assets/3dprinting/wheel-jig-calibration-3.jpg | Wheel Jig Calibration
+" %}
