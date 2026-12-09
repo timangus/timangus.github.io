@@ -18,9 +18,10 @@ I'm a bit perplexed by their choice of connector here, to be frank. It's a conne
 
 Anyway, it is what it is, and in a case of (almost) square peg, (almost) round hole, I needed to find a less ugly way to make it accessible. The connector itself is only a millimetre or so narrower than the hole through which I intended for it to be available so engineering something to hold it in place was going to be tricky from a clearance and tolerance point of view. As a first step I used some silicone putty to take a mould of the orifice I would be working to, and subsequently cast a replica in epoxy resin.
 
-![Pouring Mould](/assets/bikes/pinion-charge-port-2.jpg)
-
-![Epoxy Cast](/assets/bikes/pinion-charge-port-3.jpg)
+{% include carousel.html images="
+/assets/bikes/pinion-charge-port-2.jpg | Pouring Mould
+/assets/bikes/pinion-charge-port-3.jpg | Epoxy Cast
+" %}
 
 Basically this is a time saving device, wherein testing a prototype does not require opening two doors, descending a flight of stairs, opening the garage, finding the prototype doesn't fit, then reversing the aforementioned steps and trying again. I could of course bring my bike upstairs into my flat but, while I love my bike very much, I also love the state of my carpets. In order to complete my prototyping tools, I also needed a replica of the connector itself.
 
@@ -42,9 +43,10 @@ The flexibility of TPU is useful in three separate ways for my purposes here:
 * The connector is (obviously) on the end of a cable which must exit the connector holder. The only way it could be assembled without first cutting the cable is if the holder is flexed open and the connector and cable inserted through a strategically placed slit in its side.
 * Given the electrical nature of the system, moisture is the enemy. Making the cap fit tightly should in theory prevent any ingress; this is only possible if it's flexible enough to deform and snap into place.
 
-![CAD Render 1](/assets/bikes/pinion-charge-port-6.png)
-
-![CAD Render 2](/assets/bikes/pinion-charge-port-7.png)
+{% include carousel.html images="
+/assets/bikes/pinion-charge-port-6.png | CAD Render 1
+/assets/bikes/pinion-charge-port-7.png | CAD Render 2
+" %}
 
 Actually fixing the connector to the holder was a problem. I briefly considered using some kind of adhesive but this makes repairs or future changes more difficult, so I was keen to avoid this if possible. I had noticed that the rear most cylindrical section of the connector had a very slight negative taper to it, which when clamped creates a mechanical fixing of sorts, albeit a weak one. To actually facilitate the clamping I turned to the humble [zip tie](https://en.wikipedia.org/wiki/Cable_tie), surely one of the unsung heroes of the modern world. The holder has two external channels to locate said zip ties, preventing any lateral movement once tight. The zip tie nearest the frame hole doesn't mechanically arrest the connector like the other does, but it at least provides some additional clamping friction.
 
@@ -54,15 +56,17 @@ Actually fixing the connector to the holder was a problem. I briefly considered 
 
 Having proved the print could work with the epoxy casting, the only thing left to do was install it in the real thing.
 
-![Zip Tied](/assets/bikes/pinion-charge-port-9.jpg)
-
-![Pre Insertion](/assets/bikes/pinion-charge-port-10.jpg)
+{% include carousel.html images="
+/assets/bikes/pinion-charge-port-9.jpg | Zip Tied
+/assets/bikes/pinion-charge-port-10.jpg | Pre Insertion
+" %}
 
 It was a bit of a squeeze to get the head of the forward most zip tie through the hole, but it's just about large enough.
 
-![Installed](/assets/bikes/pinion-charge-port-11.jpg)
-
-![Charging](/assets/bikes/pinion-charge-port-12.jpg)
+{% include carousel.html images="
+/assets/bikes/pinion-charge-port-11.jpg | Installed
+/assets/bikes/pinion-charge-port-12.jpg | Charging
+" %}
 
 It takes a fair bit of physical effort to actually connect the charger, mostly due to the design of the connector seemingly being intended for a more permanent connection, as I mentioned earlier. As a result of this, I was concerned that pulling the charger out might bring the connector with it, but fortunately this doesn't seem to be the case.
 
