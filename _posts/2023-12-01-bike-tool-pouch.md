@@ -15,6 +15,7 @@ Here's [what I came up with](https://www.printables.com/model/666101-road-bike-e
 
 Thankfully I haven't needed to use its contents yet. In saying that I've probably now jinxed it.
 
-![Pouch](/assets/3dprinting/tool-pouch-2.jpg)
-
-![Pouch](/assets/3dprinting/tool-pouch-3.jpg)
+{% include carousel.html images="
+/assets/3dprinting/tool-pouch-2.jpg | Pouch
+/assets/3dprinting/tool-pouch-3.jpg | Pouch
+" %}
