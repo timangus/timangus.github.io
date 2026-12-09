@@ -15,9 +15,10 @@ The original mount is really intended for the lever to run top to bottom, and to
 
 As you can see it's basically just a copy of the original one, but with the actual mounting interface re-positioned. I *may* have got away with just using the prototype as is, but it would be much better made in metal, so that's what I did.
 
-![CNC Machined Dropper Lever Mount](/assets/bikes/dropper-bracket-3.jpg)
-
-![CNC Machined Dropper Lever Mount](/assets/bikes/dropper-bracket-4.jpg)
+{% include carousel.html images="
+/assets/bikes/dropper-bracket-3.jpg | CNC Machined Dropper Lever Mount
+/assets/bikes/dropper-bracket-4.jpg | CNC Machined Dropper Lever Mount
+" %}
 
 Here it is on the bike.
 
