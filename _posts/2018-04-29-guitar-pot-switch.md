@@ -17,9 +17,10 @@ Fast forward 20 years, and 3D printing makes it easy to prototype and experiment
 
 At the same time I refreshed all the frankly shocking soldering, and 3D printed a mounting system for the sockets and controls that live on the side of the guitar, replacing a bit of sheet metal that worked, but was far from robust.
 
-![Control Mounting](/assets/guitar/control-mounting.jpg)
-
-![Control Mounting](/assets/guitar/control-mounting-2.jpg)
+{% include carousel.html images="
+/assets/guitar/control-mounting.jpg | Control Mounting
+/assets/guitar/control-mounting-2.jpg | Control Mounting
+" %}
 
 Rather than go through exactly what I did in words, it's easier explained in video, suffice it to say there are various clips that snap into place to hold things securely.
 
