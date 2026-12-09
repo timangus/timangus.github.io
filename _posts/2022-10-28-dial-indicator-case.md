@@ -9,9 +9,10 @@ I bought a [Mitutoyo](https://www.mitutoyo.co.uk/) dial indicator to replace the
 
 If I didn't get a case it would inevitably end up getting crunched on something or other, so I broke out [Fusion](https://www.autodesk.com/uk/products/fusion-360) and designed [one](https://www.printables.com/model/304725-case-for-mitutoyo-no-2046f-dial-indicator).
 
-![Dial Indicator Case](/assets/3dprinting/dial-indicator-case-1.jpg)
-
-![Dial Indicator Case](/assets/3dprinting/dial-indicator-case-2.jpg)
+{% include carousel.html images="
+/assets/3dprinting/dial-indicator-case-1.jpg | Dial Indicator Case
+/assets/3dprinting/dial-indicator-case-2.jpg | Dial Indicator Case
+" %}
 
 The most interesting part of the case is the latch, designed both to print without support and to be springy so that it flexes open and shut.
 
