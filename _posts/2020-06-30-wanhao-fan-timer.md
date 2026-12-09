@@ -13,11 +13,11 @@ It was hard wired to turn on with the machine itself, and it's not quiet. To som
 
 Honestly this had taken me quite a while, having needed to reawaken decades old analogue electronics knowledge. What I probably should have done is cut my losses and just use a microcontroller, doing it much more simply in software (simple is a matter of perspective here, I guess), but I'm stubborn and I persevered. To complete the old school look, I used a bit of stripboard, ending up with a daughter board for the print head's connector block.
 
-![Wanhao Fan Daughter Board](/assets/electronics/wanhao-fan-2.jpg)
-
-![Wanhao Fan Daughter Board](/assets/electronics/wanhao-fan-3.jpg)
-
-![Wanhao Fan Daughter Board](/assets/electronics/wanhao-fan-4.jpg)
+{% include carousel.html images="
+/assets/electronics/wanhao-fan-2.jpg | Wanhao Fan Daughter Board
+/assets/electronics/wanhao-fan-3.jpg | Wanhao Fan Daughter Board
+/assets/electronics/wanhao-fan-4.jpg | Wanhao Fan Daughter Board
+" %}
 
 It ended up working pretty well, and hasn't given me any trouble since.
 
