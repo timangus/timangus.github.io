@@ -28,9 +28,10 @@ It's the area immediately behind the cable holes that I had identified as having
 
 I decided instead that it would be better to use a mechanical mount that held the battery aloft. This way should it fail I would be able to iterate on the design without being concerned with extricating failed parts and/or their adhesive. Helpfully the downtube tapers slightly, lending itself to having any potential support structure wedge itself into position without the possibility of it moving. I designed such a rear support structure, shaped in such a way as it could be inserted horizontally into the frame and then tipped up and assembled into position by the main body of the battery holder. I also put various cut outs and holes in place for the loom to pass through. In retrospect I should have made these a bit bigger as it's a tight squeeze, though obviously that would have compromised the structure slightly.
 
-![Frame Model](/assets/bikes/pinion-ss-3.png)
-
-![Frame Model](/assets/bikes/pinion-ss-4.png)
+{% include carousel.html images="
+/assets/bikes/pinion-ss-3.png | Frame Model
+/assets/bikes/pinion-ss-4.png | Frame Model
+" %}
 
 The battery holder itself is designed to take advantage of the inherent flexibility of plastic in that it bends sufficiently to clear the smaller hole through which it must pass, but then rebound into its original shape such that it provides a face for clamping into position. The clamping itself is provided by an external cover plate. I felt confident enough in my design now that I thought it had a chance of actually working, so I bit the bullet and ordered a gearbox. Thanks to [some idiots](https://www.bbc.co.uk/news/politics/eu_referendum/results) it took bloody ages to arrive and cost me 25% more than it really needed to, but hey ho.
 
@@ -40,19 +41,20 @@ The battery holder itself is designed to take advantage of the inherent flexibil
 
 I had already been 3D printing prototypes in order to get a physical sense of my ideas -- there's something about holding an object in your hands that garners more insight than if you're just staring at it on a screen. I now had the real thing though, so could produce prints to match the actual objects involved.
 
-![Prototype](/assets/bikes/pinion-ss-6.jpg)
-
-![Prototype](/assets/bikes/pinion-ss-7.jpg)
-
-![Prototype](/assets/bikes/pinion-ss-8.jpg)
+{% include carousel.html images="
+/assets/bikes/pinion-ss-6.jpg | Prototype
+/assets/bikes/pinion-ss-7.jpg | Prototype
+/assets/bikes/pinion-ss-8.jpg | Prototype
+" %}
 
 <iframe style="width: 100%; aspect-ratio: 9 / 16" src="https://www.youtube.com/embed/43MBkdhP2I0" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
 
 Incidentally this was the first time I've used heat set thread inserts. They're definitely a lot less hassle that using captive nuts, which probably wouldn't have been an option here anyway, due to space constraints. Hopefully they prove comparably adept mechanically. By this point I was rapidly running out of excuses to delay any potential frameicide, but one thing I did do was to run a couple of simple static load [FEA](https://en.wikipedia.org/wiki/Finite_element_method) tests.
 
-![FEA](/assets/bikes/pinion-ss-9.png)
-
-![FEA](/assets/bikes/pinion-ss-10.png)
+{% include carousel.html images="
+/assets/bikes/pinion-ss-9.png | FEA
+/assets/bikes/pinion-ss-10.png | FEA
+" %}
 
 Honestly my understanding is paddling pool shallow here, but the results I got at least reassured me that I wasn't making an *obviously* terrible decision. My intuition told me that a centrally placed flat hole with rounded corners shouldn't have a significant effect on the structure, but nevertheless it was nice to have some numbers to back that assertion up.
 
@@ -60,17 +62,18 @@ Honestly my understanding is paddling pool shallow here, but the results I got a
 
 With the hole position and size now finalised, I printed up a guide jig that screwed into the 4 forward-most of the gearbox mounting holes, making it very difficult to screw it up.
 
-![Cutting the Hole](/assets/bikes/pinion-ss-11.jpg)
-
-![Cutting the Hole](/assets/bikes/pinion-ss-12.jpg)
-
-![Cutting the Hole](/assets/bikes/pinion-ss-13.jpg)
+{% include carousel.html images="
+/assets/bikes/pinion-ss-11.jpg | Cutting the Hole
+/assets/bikes/pinion-ss-12.jpg | Cutting the Hole
+/assets/bikes/pinion-ss-13.jpg | Cutting the Hole
+" %}
 
 Trembling slightly, I removed the bulk of the centre section with a [Dremel](https://www.dremel.com/) and then gradually snuck up on the perimeter using a rather nice set of [Perma-Grit](https://permagrit.com/) files that I had bought. I don't need much of an excuse to buy new tools. There was no going back now, so I forged ahead and trial fit the prototypes that I had printed. As I had expected, some adjustment was required as the inside of the frame didn't match what I had modelled, indeed it would be a huge surprise if everything *did* work straight away. To get a good fit, I found the most expedient way was to print a deliberately undersized version of the rear support and coat the mating faces in [epoxy putty](https://www.milliput.com/), take an impression, adjust the CAD model to match the results, then print again and iterate as required.
 
-![Rear Support Fitting](/assets/bikes/pinion-ss-14.jpg)
-
-![Rear Support Fitting](/assets/bikes/pinion-ss-15.jpg)
+{% include carousel.html images="
+/assets/bikes/pinion-ss-14.jpg | Rear Support Fitting
+/assets/bikes/pinion-ss-15.jpg | Rear Support Fitting
+" %}
 
 I think I also had to adjust the rear clamping faces of the holder itself, as the internal corners of the frame had more of a radius that I was anticipating. Anyway, eventually I got a decent fit, good enough for a trial mounting.
 
@@ -80,9 +83,10 @@ I think I also had to adjust the rear clamping faces of the holder itself, as th
 
 I had decided early on in the process that FDM printed PLA was probably not going to be suitable as a material. On the holder part in particular, in order to facilitate its flexture, it has several very thin sections that are not ideal from a layer bonding point of view, and I didn't have a lot of confidence in such a part surviving long term (ab)use. Instead therefore, I intended (for the first time) to get the parts commercially printed, eventually settling on [MJF](https://www.hp.com/gb-en/printers/3d-printers/products/multi-jet-technology.html) technology to print in PA-12 Nylon.
 
-![MJF Print](/assets/bikes/pinion-ss-16.jpg)
-
-![MJF Print](/assets/bikes/pinion-ss-17.jpg)
+{% include carousel.html images="
+/assets/bikes/pinion-ss-16.jpg | MJF Print
+/assets/bikes/pinion-ss-17.jpg | MJF Print
+" %}
 
 The technology we have available to us today really is extraordinary; these fully functional and strong parts only cost me about £25 to get manufactured. Only a decade or so ago, the only realistic prospect of getting a part like this made would be to machine various dies and injection mould -- this would obviously be prohibitively expensive by orders of magnitude. It's probably only a matter of time before such powdered polymer based systems are available to hobbyists at a reasonable price. Anyway the lion's share of the work was now complete and I could install the system in the frame. This wasn't entirely straightforward due the awkward shape/length of the loom and the fact that none of it was ever supposed to be employed as it was, but I got there eventually. All that remained was to find a place for the speed sensor.
 
@@ -94,9 +98,10 @@ This old school reed switch and wheel magnet affair is an optional component of 
 
 Incidentally I discovered an [interesting slicer setting](https://www.reddit.com/r/3Dprinting/comments/1gs2ewd/psa_do_your_thin_walled_prints_look_like_this_on/) during my experiments here. I confess I was a little worried that the cover wouldn't be robustly fixed enough to stay in place; it just snaps in, relying on the flexibility of the plastic. Having said that it appears to be coping just fine.
 
-![Sensor Cover Off](/assets/bikes/pinion-ss-19.jpg)
-
-![Sensor Cover On](/assets/bikes/pinion-ss-20.jpg)
+{% include carousel.html images="
+/assets/bikes/pinion-ss-19.jpg | Sensor Cover Off
+/assets/bikes/pinion-ss-20.jpg | Sensor Cover On
+" %}
 
 The [Deviate](https://www.deviatecycles.com/) family of bikes are all so called *high pivot* which means that the sensor cable needed to take a particularly circuitous route in order to connect to the main loom, and as luck would have it said cable was fractionally too short, so I had to [extend it]({% post_url 2024-10-28-cable-extension %}). I now have a [longer one](https://fit-ebike.com/en-en/fit-speed-sensor-for-brake-disc-magnet-with-mini-f-plug/501629) that I'll fit in due course. Besides a few cable management bits and pieces though, it was now sufficiently done to actually use in anger.
 
