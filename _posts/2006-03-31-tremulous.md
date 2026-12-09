@@ -18,9 +18,10 @@ First it was with Doom, which allowed for the construction of third party maps, 
 
 Gloom was held back by Quake 2 though, where strictly speaking only the server side code could be modified. This led to compromises and hacks, and despite my huge enjoyment of the game, I couldn't help but feel the concept deserved to be expanded upon. When [Quake 3](https://en.wikipedia.org/wiki/Quake_III_Arena) was released in December 1999, I decided I'd have a crack at it. In hindsight this was insanely ambitious, not least because with each successive generation of hardware enabling more possibilities, the bar to entry was raised and the total quantity of work increased. Indeed, I think the Quake 3 era of the early 2000s is probably the last generation where amateurs could feasibly pull off a total conversion. Nevertheless in my spare time as a first year undergraduate (which lets face it, is in ample supply), I started experimenting. I don't remember the exact timings but probably by towards the end of 2000 I had a viable working prototype; a long way short of an actual playable game but proof that it might be within my capabilities, to myself if nobody else.
 
-![Coder Assets](/assets/software/tremulous-coderassets.jpg)
-
-![Prototype](/assets/software/tremulous-prototype.jpg)
+{% include carousel.html images="
+/assets/software/tremulous-coderassets.jpg | Coder Assets
+/assets/software/tremulous-prototype.jpg | Prototype
+" %}
 
 ## Finding a Team
 
@@ -28,27 +29,24 @@ Now obviously the coding is only one part of making a game, there is no way anyo
 
 Around this juncture I got talking to Mike 'Veda' Mcinnerney about my woes. Mike had made a map on the original Gloom, and was undoubtedly talented. He was also a handful of years older than me so had a maturity that I lacked, something I probably didn't appreciate aged 18. Eventually he agreed to help out, making a map true to theme that eclipsed my feeble efforts. Between us we also hashed out the game design, hugely simplifying it and returning to the aliens theme. Simply having some viable art direction and progress was a huge shot in my arm and my enthusiasm was reignited. The secondary effect of having Mike on board was that him trusting me brought a modicum of credibility to the project. I was no longer just a guy with no track record, promising the moon. Subsequently more talent was attracted and it was starting to look like it might actually be possible to make this thing happen. Ultimately Mike didn't spend that long on Tremulous as he was just starting to get his own professional games career underway. As far as I know he's still working at [Blizzard](https://www.blizzard.com/) (of Warcraft and Starcraft fame). Anyway I'm very grateful to him for giving me the impetus to keep going, and indeed everyone that preceded his involvement; maybe nothing came of it but it gave me confidence, if nothing else.
 
-![Teleports](/assets/software/tremulous-teleports.jpg)
-
-![Guns](/assets/software/tremulous-2guns.jpg)
-
-![Granger Test](/assets/software/tremulous-granger-test.jpg)
-
-![Early Reactor](/assets/software/tremulous-early-reactor.jpg)
-
-![Early Hive Mind](/assets/software/tremulous-hivemind.gif)
+{% include carousel.html images="
+/assets/software/tremulous-teleports.jpg | Teleports
+/assets/software/tremulous-2guns.jpg | Guns
+/assets/software/tremulous-granger-test.jpg | Granger Test
+/assets/software/tremulous-early-reactor.jpg | Early Reactor
+/assets/software/tremulous-hivemind.gif | Early Hive Mind
+" %}
 
 ## Steadily Sporadic
 
 Describing Tremulous' development this way probably makes it sound more intense than it actually was. The reality was that in between my studies (and later work) things progressed in fits and starts, there were certainly periods of time where nothing got done. On the other hand, it now at least had momentum, and in the distance there was a faint glow at the end of the tunnel. Importantly, in Nick 'Jex' Jansens and Robin 'OverFlow' Marshall, we now had an art direction and artistic ability, things I lack. Equally importantly, I think we all share a slightly silly sense of humour, which is a good catalyst toward working well together. It's safe to say that without Nick and Robin's help, Tremulous would never had been completed. There isn't really much to say about the development itself at this point, it progressed at a steady pace, albeit sporadically, if indeed you can be steadily sporadic. The point is that work was being done, indeed I don't really remember much impediment to anything at this point besides just the willingness to put in the hours. Some game design inevitably changed; the one thing that springs to mind is a fairly significant reordering of the alien classes, yielding a more cohesive progression. Several others also chipped in to development, mappers Jan, Gordon, Tristan and Nina, also Paul for saving the day with the human player model late in the day. And I can't forget Chris for doing much of the sound.
 
-![Early HUD](/assets/software/tremulous-early-hud.jpg)
-
-![Early HUD](/assets/software/tremulous-early-hud2.jpg)
-
-![Battlesuit Modelling](/assets/software/tremulous-bsuit-wip.jpg)
-
-![Hives](/assets/software/tremulous-hives.jpg)
+{% include carousel.html images="
+/assets/software/tremulous-early-hud.jpg | Early HUD
+/assets/software/tremulous-early-hud2.jpg | Early HUD
+/assets/software/tremulous-bsuit-wip.jpg | Battlesuit Modelling
+/assets/software/tremulous-hives.jpg | Hives
+" %}
 
 After I graduated things slowed down a bit as I had to get a [job](https://en.wikipedia.org/wiki/VIS_Entertainment), which obviously cuts down significantly on one's free time, especially in that my first job post-university was in the video games industry; when you're doing game development during the day that leaves little motivation to do it in the evening too. Nevertheless following a patch of redundancy after the demise of said employer, I had a bit more time to spend. It was now a full five years after I had first put fingers to keyboard and between us we now had an actual playable game. For a game as complex as Tremulous it obviously wasn't born perfect, so we scheduled regular play tests in order to work out the kinks and more importantly make sure there was some balance between the asymmetric teams. It's here that I must make a special mention to Asa 'Norfenstein' Kravets. He had been a somewhat prolific player of Gloom and had become interested in Tremulous. Initially he joined us for play testing, but it became clear in short order that he had an innate ability to know when things were too weak or too strong and what to do to fix it. I've lost touch now, but if Asa didn't end up in some kind of QA and/or game design role it's a crying shame. It's a miracle that Tremulous has any sort of balance at all; there are so many variables that it's impossible to shake them all into position. Certain game sizes and maps always favoured one side or the other, but in the end it was "good enough".
 
@@ -78,11 +76,10 @@ This is all to say that of all the things I have made in my time, Tremulous is e
 
 ![Nick, Tim and Robin](/assets/software/tremulous-dev-team.jpg)
 
-![Main Screen](https://tremulous.net/screenshots/1.jpg)
-
-![Screenshot 2](https://tremulous.net/screenshots/2.jpg)
-
-![Screenshot 3](https://tremulous.net/screenshots/3.jpg)
-
-![Screenshot 4](https://tremulous.net/screenshots/4.jpg)
+{% include carousel.html images="
+https://tremulous.net/screenshots/1.jpg | Main Screen
+https://tremulous.net/screenshots/2.jpg | Screenshot 2
+https://tremulous.net/screenshots/3.jpg | Screenshot 3
+https://tremulous.net/screenshots/4.jpg | Screenshot 4
+" %}
 
