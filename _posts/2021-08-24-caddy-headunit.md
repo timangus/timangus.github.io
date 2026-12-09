@@ -18,9 +18,10 @@ The choice for replacing it was quite wide; obviously there are a great many thi
 
 The old stereo used a "standard" Quadlock, but it turns out the new one had a newer "standard" Quadlock. I think initially I used an adapter but eventually ended up re-pinning a new connector as I was putting other stuff in there and it was getting too messy.
 
-![Old Quadlock](/assets/caddy/headunit-2.jpg)
-
-![New Quadlock](/assets/caddy/headunit-3.jpg)
+{% include carousel.html images="
+/assets/caddy/headunit-2.jpg | Old Quadlock
+/assets/caddy/headunit-3.jpg | New Quadlock
+" %}
 
 As such it wasn't quite a it-just-works situation, but with a bit of patience it wasn't too difficult. The new head unit is a 5K7 035 200 K.
 
@@ -34,21 +35,24 @@ Examining the Quadlock pin-out, I assumed that connecting a USB socket (to conne
 
 Having eventually figured this out, I needed to decide on a location to put the socket. At the same time I had got hold of a centre console out of a Touran to replace the stock Caddy one. This common mod give you a nicer handbrake lever, armrest and cubby hole to store things. In said cubby hole is an old school 3.5 AUX jack for plugging your phone (or other audio device) into.
 
-![AUX jack](/assets/caddy/headunit-5.jpg)
-
-![AUX jack](/assets/caddy/headunit-6.jpg)
+{% include carousel.html images="
+/assets/caddy/headunit-5.jpg | AUX jack
+/assets/caddy/headunit-6.jpg | AUX jack
+" %}
 
 This was the ideal location as I could connect my phone and store it neatly out of sight. Unfortunately in an *almost* literal case of square peg, round hole, the new USB socket wasn't going to work in this location, unless I came up with a way of forcing it to do so.
 
-![USB Adapter](/assets/caddy/headunit-8.jpg)
-
-![USB Adapter](/assets/caddy/headunit-9.jpg)
+{% include carousel.html images="
+/assets/caddy/headunit-8.jpg | USB Adapter
+/assets/caddy/headunit-9.jpg | USB Adapter
+" %}
 
 This [adapter](https://www.printables.com/model/156663-vw-volkswagen-usb-to-aux-jack-adapter-5q0035726-to) does just that, allowing for the USB socket to be fitted in place of the AUX socket. I gave it the sanding and painting treatment to make it a bit less 3D-printy. It's worked out pretty well.
 
-![USB Adapter](/assets/caddy/headunit-10.jpg)
-
-![USB Adapter](/assets/caddy/headunit-11.jpg)
+{% include carousel.html images="
+/assets/caddy/headunit-10.jpg | USB Adapter
+/assets/caddy/headunit-11.jpg | USB Adapter
+" %}
 
 ## Other Bits and Pieces
 
