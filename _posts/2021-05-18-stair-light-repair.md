@@ -9,11 +9,11 @@ I got a knock at my door one evening from one of my neighbours asking if I "knew
 
 I expected that it was just the battery that had failed, so I replaced it. When this didn't make any difference I had a closer look. They're quite fascinating devices, basically a big electro-mechanical watch, and frighteningly accurate given their entirely autonomous nature.
 
-![Time Clock](/assets/flat/timeclock-1.jpg)
-
-![Time Clock](/assets/flat/timeclock-2.jpg)
-
-![Time Clock](/assets/flat/timeclock-3.jpg)
+{% include carousel.html images="
+/assets/flat/timeclock-1.jpg | Time Clock
+/assets/flat/timeclock-2.jpg | Time Clock
+/assets/flat/timeclock-3.jpg | Time Clock
+" %}
 
 You can just about see it, inline with the right of my thumb, where one of the brass sheet metal parts had decided that ~25 years of service was quite enough for it and folded back past the intended 90 degrees. There was a score mark on the brass, presumably designed to induce a fold at the correct place, but inevitably also leading to a stress riser. I took it to bits.
 
