@@ -45,15 +45,17 @@ In addition to the other components I also made this tiny little shim that glues
 
 In addition to the poor injection moulding, another shortcoming of the third party brake light is that the fresnel diffuser is completely absent, meaning that when the brake light is activated you see each individual LED quite distinctly. I'm not particularly bothered by this myself in that unless something has gone horribly wrong, I'm unlikely to be looking at my own brake lights. On the other hand, my friendly local MOT inspector may not see things quite the same way, so I took the diffuser from the existing brake light and carefully modified it via sandpaper to fit the new housing, because obviously it can't be easy and just slot in to the knock-off.
 
-![Sanding Diffuser](/assets/caddy/digital-mirror-dashcam-10.jpg)
-
-![Diffuser Fitted](/assets/caddy/digital-mirror-dashcam-11.jpg)
+{% include carousel.html images="
+/assets/caddy/digital-mirror-dashcam-10.jpg | Sanding Diffuser
+/assets/caddy/digital-mirror-dashcam-11.jpg | Diffuser Fitted
+" %}
 
 It needed a bit more finagling with a heat gun to bend some of the assembly tabs into places they now needed to be, and the metal mounting plates from the original light needed some modification to fit the new one, but eventually a cobbled together solution was arrived at, and the whole thing fitted to the rear door of the van.
 
-![Back Cover Fitted](/assets/caddy/digital-mirror-dashcam-12.jpg)
-
-![Rear Light and Camera Fitted](/assets/caddy/digital-mirror-dashcam-7.jpg)
+{% include carousel.html images="
+/assets/caddy/digital-mirror-dashcam-12.jpg | Back Cover Fitted
+/assets/caddy/digital-mirror-dashcam-7.jpg | Rear Light and Camera Fitted
+" %}
 
 ## Wiring It In
 
